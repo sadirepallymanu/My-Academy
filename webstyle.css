@@ -1,0 +1,93 @@
+.body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.text{
+    text-align: center;
+    margin-top: 0px;
+    padding: 50px;
+    color: white;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.classhome{
+    width: 80%;
+    padding: 5px;
+    padding-top: 0%;
+    margin-left:35%;
+    color: rgb(255, 255, 255);
+}
+.banner{
+    background-image: url("edubanner.jpg");
+    width: 100vw;
+    height: 80vh;
+    background-size: cover;
+}
+
+
+.parent {
+    display: grid;
+    margin-top: 25px    ;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+    
+.div1 {
+    grid-column-start: 1;
+}
+.div1 img {
+    max-width: 100%;
+    height: 200px;
+    display: block;
+    border-radius: 10px;
+    margin-left: 10px;
+}
+
+.div2 {
+    grid-column-start: 2;
+    margin-left: 15px;
+}
+
+.div2 img {
+    max-width: 100%;
+    height: 200px;
+    display: block;
+    border-radius: 10px;
+}
+
+.div3 {
+    grid-column-start: 3;
+}
+
+.div3 img {
+    max-width: 100%;
+    height: 200px;
+    display: block;
+    border-radius: 10px;
+}
+
+.div4 {
+    grid-column-start: 4;
+}
+
+.div4 img {
+    max-width: 100%;
+    height: 200px;
+    display: block;
+    border-radius: 10px;
+}    
+
+.div5 {
+    grid-column-start: 5;
+}
+
+.div5 img {
+    max-width: 100%;
+    height: 200px;
+    display: block;
+    border-radius: 10px;
+}    

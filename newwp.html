@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Web</title>
+        <link href="style1.css" rel="stylesheet">
+        <link href="webstyle.css" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    <div class="navbar">
+        <div class="logo">MyAcademy</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#course">Courses</a></li>
+            <li><a href="#enroll">Enroll</a></li>
+            <li><a href="#register">Register</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+        <div class="acadamy">&#9776;</div>
+    </div>
+    <div class="banner">
+        <h2 class="text">Welcome to My Acadamy</h2>
+        <div class="classhome">
+            <p> 
+                At MyAcademy, we believe that learning should be inspiring, accessible, and transformative.
+                <br> 
+                Whether you're just starting your journey or looking to sharpen your skills, 
+                our platform is designed<br> to empower learners of all ages and backgrounds.
+                <br>We offer a curated selection of high-quality courses taught by experienced instructors from around 
+                <br>the world. From coding and design to marketing and photography, each course is crafted to help you <br>grow — professionally and personally.
+                <br>
+                <br>
+                <b style="color: black;">Our Mission</b>
+                <br>
+                To make world-class education available to everyone, everywhere. We aim to bridge the gap between <br>ambition and achievement by providing tools, resources, and guidance that spark curiosity and fuel success
+
+            </p>
+        </div>    
+    </div>
+    <div id="course">
+        <h2 style="padding-left: 5px;">Courses</h2>
+        <div class="parent">
+            <div class="div1">
+                <img src="web dev.png">
+                <h4>Web Development</h4>
+                <h6>Duration : 8 Weeks</h6>
+                <p>Instructor Name:Joe
+                    <br>Price:&#8377;1200
+                    <br>Rating:&#9733;&#9733;&#9733;&#9733;&#9734;
+                </p>
+                <button type="button" style="background-color: azure;"><a href="#enroll">Enroll</a></button>
+            </div>
+            <div class="div2">
+                <img src="pyth.webp">
+                <h4>Python From Basics</h4>
+                <h6>Duration : 8 Weeks</h6>
+                <p>Instructor Name:John Snow
+                    <br>Price:&#8377;1000
+                    <br>Rating:&#9733;&#9733;&#9733;&#9733;&#9734;
+                </p>
+                <button type="button" style="background-color: azure;"><a href="#enroll">Enroll</a></button>
+            </div>
+            <div class="div3">
+                <img src="dbms.webp">
+                <h4>DBMS</h4>
+                <h6>Duration : 12 Weeks</h6>
+                <p>Instructor Name:Samuel roy
+                    <br>Price:&#8377;1500
+                    <br>Rating:&#9733;&#9733;&#9733;&#9733;&#9733;
+                </p>
+                <button type="button" style="background-color: azure;"><a href="#enroll">Enroll</a></button>
+            </div>
+            <div class="div4">
+                <img src="https://img.freepik.com/free-photo/man-sits-end-trolltunga-before-mountains_1304-5318.jpg?t=st=1774330179~exp=1774333779~hmac=1d17a932f389c8af3cf4101f30a7597964c70f7f6b7381c7d0165e24e1a49d67&w=1480">
+                <h4>Nature Study</h4>
+                <h6>Duration : 8 Weeks</h6>
+                <p>Instructor Name:S Manu
+                    <br>Price:&#8377;600
+                    <br>Rating:&#9733;&#9733;&#9733;&#9734;&#9734;
+                </p>
+                <button type="button" style="background-color: azure;"><a href="#enroll">Enroll</a></button>
+            </div>
+            <div class="div5">
+                <img src="dsa.webp">
+                <h4>DataStructures & Algorithms</h4>
+                <h6>Duration : 12 Weeks</h6>
+                <p>Instructor Name:Babji Tata
+                    <br>Price:&#8377;1500
+                    <br>Rating:&#9733;&#9733;&#9733;&#9733;&#9733;
+                </p>
+                <button type="button" style="background-color: azure;"><a href="#enroll">Enroll</a></button>
+            </div>
+        </div>
+    </div>
+    <div id="enroll">
+        <form id="enrollForm">
+            <h2>Course Enrollment Form</h2>           
+            <label for="name">Full Name:</label>
+            <input type="text" id="enrollName" name="name" placeholder="Your Name" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="enrollEmail" name="email" placeholder="Your Email" required>
+            
+            <label for="phone">Phone:</label>
+            <input type="tel" id="enrollPhone" name="phone" placeholder="Your Phone Number">
+            
+            <label for="course">Select Course:</label>
+            <select id="enrollCourse" name="course" required>
+                <option value="">--Choose a Course--</option>
+                <option value="webdev">Web Development</option>
+                <option value="python">Python From Basics</option>
+                <option value="dbms">DBMS</option>
+                <option value="nature">Nature Study</option>
+                <option value="dsa">Data Structures & Algorithms</option>
+            </select>
+
+            <label for="duration">Course Duration:</label>
+            <select id="enrollDuration" name="duration" required>
+                <option value="">--Choose Duration--</option>
+                <option value="8">8 Weeks</option>
+                <option value="12">12 Weeks</option>
+            </select>
+
+            <button type="submit">Enroll Now ➜</button>
+        </form>
+    </div>
+
+    <div id="register" style="margin-top: 25px;">
+        <form id="registerForm">
+            <h2>Register/Login</h2>
+            <label>Name</label>
+            <input type="text" id="regName">
+            <label>Email</label>
+            <input type="email" id="regEmail"> 
+            <label>Password</label>
+            <input type="password" id="regPassword">
+            <label>Confirm Password</label>
+            <input type="password" id="regConfirmPassword">  
+            <button type="submit">Submit</button> 
+        </form>
+    div>
+
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-info">
+            <p><strong>Address:</strong> 123 Learning Street, Hyderabad, India</p>
+            <p><strong>Email:</strong> info@myacademy.com</p>
+            <p><strong>Phone:</strong> +91 98765 43210</p>
+        </div>
+
+        <form class="contact-form" action="submit_form.php" method="post">
+            <h3>Inquiry Form</h3>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send Message ➜</button>
+        </form>
+    </section>
+    <script src="Registor.js"></script>
+    <script src="enroll.js"></script>
+    </body>
+</html>
